@@ -1,0 +1,18 @@
+
+  #searchInput {
+    padding: 10px;
+    width: 250px;
+    font-size: 16px;
+  }
+
+  #searchButton {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .cart-item {
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+  }
